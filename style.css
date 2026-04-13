@@ -1,0 +1,115 @@
+.dra{
+    color: rgb(0, 0, 0);
+    font-size: 2.4em;
+
+}
+.bbg{
+    background-color: rgb(168, 192, 184);
+    
+}
+.mg{
+    text-align: center;
+    color: rgb(4, 21, 21);
+    font-size: 2.5em;
+
+}
+.mq{
+    color:  rgb(2, 9, 9);
+    font-size: 1.1em;
+     text-align: center;
+}
+.ms{
+    text-align: center;
+    font-size: larger;
+    text-align: center;
+}
+.kt{
+    text-align: center;
+    background-color: rgb(90, 81, 81);
+    color: beige;
+    font-size: 4.5em;
+    padding: 30px;
+
+}
+.menu{
+    text-align: center;
+}
+.menu li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    width: 180px;
+    
+    
+}
+.menu  a{
+    display: block;
+    color: rgb(0, 0, 0);
+    background-color: rgb(184, 189, 184);
+    padding: 20px;
+    text-decoration-line: inherit;
+    border-radius: 30px;
+    
+}
+.menu a:hover{
+    background-color: rgb(86, 103, 98);
+    
+}
+.HR{
+    height: 1PX;
+}
+.go a:link{
+    color: black;
+    display: block;
+    text-decoration: none; 
+}
+.go a:hover{
+    background-color: brown;
+}
+.go a:visited{
+    color: black;
+}
+.co a:link{ color: black;
+    display: block;
+    text-decoration: none;}
+.co a:hover{
+    background-color: rgb(28, 179, 28);
+}
+.co a:visited{
+    color: black;
+}
+.uk{
+    text-align: center;
+
+}
+.uk a:link{
+   
+     display: block;
+    color: rgb(255, 250, 250);
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    text-decoration-line: inherit;
+    
+}
+.uk a:visited{
+    color: rgb(255, 251, 251);
+}
+.uk a:hover{
+     background-color: rgb(125, 133, 131);
+}
+.置中{
+    text-align: center;
+    
+}
+.置中 a:hover{
+    text-align: center;
+}
+.背景顏色{
+    background-color: rgb(221, 235, 235);
+}
+.bba{background-color: rgb(223, 219, 219);}
+.bbc{background-color: rgb(107, 101, 101);}
+.bbh{background-color: rgb(4, 44, 93);}
+.bbi{background-color: aquamarine;}
+.bbj{color: rgb(232, 251, 253);}
+
